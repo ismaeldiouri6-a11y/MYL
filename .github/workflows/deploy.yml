@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           unzip -q MYL_v11_pnj_routines_corrigees.zip -d extracted
-          cp -R extracted/RUE-code-source/. _site/
+          cp -R extracted/. _site/
 
       - name: Préparer le site
         uses: actions/upload-pages-artifact@v3
